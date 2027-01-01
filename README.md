@@ -1,3 +1,5 @@
+[![f8dev](banner.svg)](https://f8dev.com)
+
 ## Hey, I'm Ivan
 
 I write low-level stuff and mess with a lot of hardware. Mostly C++ and Rust, plus ESP32s and other microcontrollers. I'm also into OS dev and game engines, and lately I've been trying to squeeze more speed out of my GPU.
